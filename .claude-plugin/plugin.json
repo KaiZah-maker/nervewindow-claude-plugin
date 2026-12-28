@@ -1,0 +1,12 @@
+{
+  "name": "nervewindow",
+  "displayName": "NerveWindow",
+  "version": "1.0.0",
+  "description": "Short guided practices for when you feel tense, wired or flat.",
+  "author": {
+    "name": "Alex Zah",
+    "url": "https://nervewindow.com"
+  },
+  "homepage": "https://nervewindow.com",
+  "license": "MIT"
+}

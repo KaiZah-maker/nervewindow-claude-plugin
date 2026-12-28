@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nervewindow": {
+      "type": "http",
+      "url": "https://nervewindow.com/mcp/"
+    }
+  }
+}
