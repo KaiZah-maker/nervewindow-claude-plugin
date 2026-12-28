@@ -8,5 +8,6 @@
     "url": "https://nervewindow.com"
   },
   "homepage": "https://nervewindow.com",
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://nervewindow.com/legal/nervewindow-privacy/#ai-assistants"
 }
