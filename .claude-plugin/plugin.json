@@ -9,5 +9,16 @@
   },
   "homepage": "https://nervewindow.com",
   "license": "MIT",
-  "privacyPolicyUrl": "https://nervewindow.com/legal/nervewindow-privacy/#ai-assistants"
+  "privacyPolicyUrl": "https://nervewindow.com/legal/nervewindow-privacy/#ai-assistants",
+  "supportUrl": "https://nervewindow.com/support/",
+  "documentationUrl": "https://nervewindow.com/mcp/docs/",
+  "termsOfServiceUrl": "https://nervewindow.com/legal/nervewindow-terms/",
+  "repository": "https://github.com/KaiZah-maker/nervewindow-claude-plugin",
+  "keywords": [
+    "calm down",
+    "breathing",
+    "stress",
+    "sleep",
+    "self-help"
+  ]
 }
